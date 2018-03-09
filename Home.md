@@ -1,16 +1,16 @@
 Method: GET
 URL: http://exemple.com/api/xat
 
-{| border="1" class="wikitable" style="border-collapse:collapse;"
-!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://exemple.com/api/xat
+{| 
+| GET http://exemple.com/api/xat
 |-
-!colspan="3"| REQUEST (entrada ''plain text'')
+| REQUEST (entrada ''plain text'')
 |-
 ! Paràmetre
 ! Valor
 ! Comentari
 |-
-| canal
+| id_grupo
 | string
 | canal de xat del què volem rebre els missatges
 |-
