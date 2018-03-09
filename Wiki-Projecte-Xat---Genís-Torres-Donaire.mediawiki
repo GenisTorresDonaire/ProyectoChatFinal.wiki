@@ -1,8 +1,5 @@
 ¡FUNCIÓN DE OBTENIÓN DE LOS ULTIMOS 20 MENSAJES O LOS ULTIMO DE LA HORA ANTERIOR!
-
-Method: GET
-URL: /chat/ultimosMensajes/
-
+<br>
 {| border="1" class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /chat/ultimosMensajes/
 |-
