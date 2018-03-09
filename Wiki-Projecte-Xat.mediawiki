@@ -1,4 +1,4 @@
-
+¡FUNCIÓN DE OBTENIÓN DE LOS ULTIMOS 20 MENSAJES O LOS ULTIMO DE LA HORA ANTERIOR!
 
 Method: GET
 URL: /chat/ultimosMensajes/
@@ -22,15 +22,7 @@ URL: /chat/ultimosMensajes/
 ! Valor
 ! Comentari
 |-
-| status
-| true/false
-| ens informa si tot ha anat bé
-|-
 | missatges
 | [ {"nick":"pere","missatge":"hola!"} , {...} , {...} ]
 | llista de missatges del canal
-|-
-| missatge
-| "canal inexistent"<br>"error intern"
-| detalls del status de la comanda
 |}
