@@ -11,9 +11,9 @@ URL: /chat/ultimosMensajes/
 ! Valor
 ! Comentari
 |-
-| canal
+| id_grupo
 | string
-| canal de xat del què volem rebre els missatges
+| id_grupo del grupo que queramos obtener sus mensajes
 |-
 !colspan="3"| RESPONSE (JSON)
 |-
