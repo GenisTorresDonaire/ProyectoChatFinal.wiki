@@ -1,6 +1,6 @@
 Welcome to the ProyectoChatFinal wiki!
 
-Method: GET  URL: /chat/ultimosMensajes/ 
+| Method: GET  URL: /chat/ultimosMensajes/ |  
 | --- --- --- |
 | **Paràmetre** | **Valor** | **Comentari** |
 | --- | --- | --- |
