@@ -23,7 +23,7 @@ URL: /chat/ultimosMensajes/
 ! Comentari
 |-
 | Mensajes
-| [ { {"created_at":"2018-03-06 16:38:31"},{"id_grupo":1},{"id_usuario":2},{"mensaje":"hola"},{"updated_at": "2018-03-06 16:38:31"},"usuario":{ {"created_at":"2018-03-05 18:28:30"},{"email":"admin@gmail.com"},{"id":2},{"name":"admin"},{nickname": "admin" },{"rol":"Admin"},{"updated_at":"2018-03-05 18:28:30"} } , {...} , {...} ]
+| [ { {"created_at":"2018-03-06 16:38:31"},{"id_grupo":1},{"id_usuario":2},{"mensaje":"hola"},{"updated_at": "2018-03-06 16:38:31"},"usuario":{{"created_at":"2018-03-05 18:28:30"},{"email":"admin@gmail.com"},{"id":2},{"name":"admin"},{nickname": "admin" },{"rol":"Admin"},{"updated_at":"2018-03-05 18:28:30"}} , {...} , {...} ]
 | Listado de mensajes y datos del usuario que ha enviado cada mensaje.
 |}
 
