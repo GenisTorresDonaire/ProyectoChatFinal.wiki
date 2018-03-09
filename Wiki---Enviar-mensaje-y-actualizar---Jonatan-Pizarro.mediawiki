@@ -1,0 +1,79 @@
+== Enviar un missatge ==
+{| border="1" class="wikitable" style="border-collapse:collapse;"
+!colspan="3"| GET "/chat/mensaje/"+chatid+"/"+mensaje
+|-
+!colspan="3"| REQUEST (entrada JSON)
+|-
+! atribut
+! valor (exemple)
+! comentari
+|-
+| id_grup
+| integer
+| Grup al que volem enviar el missatge
+|-
+| mensaje
+| string
+| cos dels missatge a enviar
+|-
+<br>
+
+== Actualizar:  ==
+{| border="1" class="wikitable" style="border-collapse:collapse;"
+!colspan="3"| GET "/chat/actualizar/
+|-
+!colspan="3"| REQUEST (entrada JSON)
+|-
+! atribut
+! valor (exemple)
+! comentari
+|-
+| id_grup
+| integer
+| Grup al que volem enviar el missatge
+|-
+| hora
+| date
+| data actual
+|-
+
+!colspan="3"| RESPONSE (JSON)
+|-
+! atribut
+! valor
+! comentari
+|-
+| mensaje
+| {
+        "created_at": "2018-03-06 16:38:31",
+        "id_grupo": 1,
+        "id_usuario": 2,
+        "mensaje": "hola",
+        "updated_at": "2018-03-06 16:38:31",
+        "usuario": {
+            "created_at": "2018-03-05 18:28:30",
+            "email": "admin@gmail.com",
+            "id": 2,
+            "name": "admin",
+            "nickname": "admin",
+            "rol": "Admin",
+            "updated_at": "2018-03-05 18:28:30"
+        }
+    }
+| nom del servei que estem utilitzant (sempre serà "xat")
+|-
+| canal
+| string
+| canal de xat al què hem volgut enviar el missatge
+|-
+| status
+| true/false
+| si la petició s'ha resolt OK (gravar missatge)
+|-
+| missatge
+| text
+| missatge amb detalls de l'execució, per ex:<br> "ERROR: JSON incorrecte"<br>"missatge enregistrat correctament"
+|}
+
+
+
