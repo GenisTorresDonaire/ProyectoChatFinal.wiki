@@ -1,4 +1,5 @@
 
+
 Method: GET
 URL: /chat/ultimosMensajes/
 
@@ -12,7 +13,7 @@ URL: /chat/ultimosMensajes/
 ! Comentari
 |-
 | id_grupo
-| string
+| integer
 | id_grupo del grupo que queramos obtener sus mensajes
 |-
 !colspan="3"| RESPONSE (JSON)
