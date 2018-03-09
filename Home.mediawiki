@@ -1,16 +1,19 @@
 Method: GET
 URL: http://exemple.com/api/xat
 
-{| 
-| GET http://exemple.com/api/xat
+Method: GET
+URL: http://exemple.com/api/xat
+
+{| border="1" class="wikitable" style="border-collapse:collapse;"
+!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://exemple.com/api/xat
 |-
-| REQUEST (entrada ''plain text'')
+!colspan="3"| REQUEST (entrada ''plain text'')
 |-
 ! Paràmetre
 ! Valor
 ! Comentari
 |-
-| id_grupo
+| canal
 | string
 | canal de xat del què volem rebre els missatges
 |-
@@ -32,6 +35,3 @@ URL: http://exemple.com/api/xat
 | "canal inexistent"<br>"error intern"
 | detalls del status de la comanda
 |}
-
-
-
