@@ -1,9 +1,9 @@
 
 Method: GET
-URL: http://exemple.com/api/xat
+URL: /chat/ultimosMensajes/
 
 {| border="1" class="wikitable" style="border-collapse:collapse;"
-!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://exemple.com/api/xat
+!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /chat/ultimosMensajes/
 |-
 !colspan="3"| REQUEST (entrada ''plain text'')
 |-
