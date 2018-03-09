@@ -18,7 +18,7 @@
 |-
 <br>
 
-== Actualizar:  ==
+
 {| border="1" class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET "/chat/actualizar/
 |-
