@@ -18,9 +18,9 @@
 |-
 <br>
 
-
+== Actualizar ==
 {| border="1" class="wikitable" style="border-collapse:collapse;"
-!colspan="3"| GET "/chat/actualizar/
+!colspan="3"| GET /chat/actualizar
 |-
 !colspan="3"| REQUEST (entrada JSON)
 |-
@@ -36,16 +36,14 @@
 | date
 | data actual
 |-
-
 !colspan="3"| RESPONSE (JSON)
 |-
 ! atribut
 ! valor
 ! comentari
 |-
-| mensaje
-| {
-        "created_at": "2018-03-06 16:38:31",
+| Mensaje
+|{ "created_at": "2018-03-06 16:38:31",
         "id_grupo": 1,
         "id_usuario": 2,
         "mensaje": "hola",
@@ -57,23 +55,6 @@
             "name": "admin",
             "nickname": "admin",
             "rol": "Admin",
-            "updated_at": "2018-03-05 18:28:30"
-        }
+            "updated_at": "2018-03-05 18:28:30" }
     }
-| nom del servei que estem utilitzant (sempre serà "xat")
-|-
-| canal
-| string
-| canal de xat al què hem volgut enviar el missatge
-|-
-| status
-| true/false
-| si la petició s'ha resolt OK (gravar missatge)
-|-
-| missatge
-| text
-| missatge amb detalls de l'execució, per ex:<br> "ERROR: JSON incorrecte"<br>"missatge enregistrat correctament"
-|}
-
-
-
+| |}
