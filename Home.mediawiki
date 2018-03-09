@@ -1,5 +1,3 @@
-Method: GET
-URL: http://exemple.com/api/xat
 
 Method: GET
 URL: http://exemple.com/api/xat
